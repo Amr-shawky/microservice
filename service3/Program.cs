@@ -12,7 +12,6 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-app.UseHttpsRedirection();
 
 app.MapGet("service3", () => {
     return "hello from service 3";
