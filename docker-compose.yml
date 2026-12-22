@@ -1,0 +1,18 @@
+services:
+  service1:
+    image: ${DOCKER_REGISTRY-}service1
+    build:
+      context: .
+      dockerfile: service1/Dockerfile
+
+  service2:
+    image: ${DOCKER_REGISTRY-}service2
+    build:
+      context: .
+      dockerfile: service2/Dockerfile
+
+  service3:
+    image: ${DOCKER_REGISTRY-}service3
+    build:
+      context: .
+      dockerfile: service3/Dockerfile
