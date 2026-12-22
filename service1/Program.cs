@@ -14,16 +14,16 @@ if (app.Environment.IsDevelopment())
 
 
 
-app.MapGet("service1", () => {
+app.MapGet("/", () => {
     return "hello from service 1";
 
 });
 
-app.MapGet("service1/callservice2", async (IHttpClientFactory factory) => {
+app.MapGet("callservice2/", async (IHttpClientFactory factory) => {
 
     var client = factory.CreateClient();
 
-    var response = await client.GetStringAsync("http://service2:8080/service2");
+    var response = await client.GetStringAsync("http://service2:8080/");
 
     return $"hello from service 1 | {response}";
 });

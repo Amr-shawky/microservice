@@ -16,3 +16,9 @@ services:
     build:
       context: .
       dockerfile: service3/Dockerfile
+
+  apigateway:
+    image: ${DOCKER_REGISTRY-}apigateway
+    build:
+      context: .
+      dockerfile: ApiGateway/Dockerfile
