@@ -22,3 +22,17 @@ services:
     build:
       context: .
       dockerfile: ApiGateway/Dockerfile
+    depends_on:
+      - service1
+      - service2
+      - service3
+
+  ocelotgatway:
+    image: ${DOCKER_REGISTRY-}ocelotgatway
+    build:
+      context: .
+      dockerfile: ocelotgatway/Dockerfile
+    depends_on:
+      - service1
+      - service2
+      - service3

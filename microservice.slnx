@@ -3,6 +3,7 @@
   <Project Path="docker-compose.dcproj">
     <Build />
   </Project>
+  <Project Path="ocelotgatway/ocelotgatway.csproj" />
   <Project Path="service1/service1.csproj" />
   <Project Path="service2/service2.csproj" />
   <Project Path="service3/service3.csproj" />
